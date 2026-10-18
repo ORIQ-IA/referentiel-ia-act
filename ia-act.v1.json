@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "verifie_le": "2026-10-18",
   "verifie_par": "Oriq",
   "licence": "CC BY 4.0",
@@ -352,7 +352,7 @@
   "sanctions": {
     "article": "99",
     "applicable_depuis": "2025-08-02",
-    "fondement": "Article 113, point b) : le chapitre XII, qui porte le régime de sanctions, s'applique depuis le 2 août 2025, à l'exception de l'article 101.",
+    "fondement": "Article 113, troisième alinéa, point b) : le chapitre XII, qui porte le régime de sanctions, s'applique depuis le 2 août 2025, à l'exception de l'article 101.",
     "exception_article_101": {
       "article": "101",
       "applicable_depuis": "2026-08-02",

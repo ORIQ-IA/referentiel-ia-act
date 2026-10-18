@@ -94,7 +94,7 @@ propre. Citez le DOI de concept, sauf si vous voulez figer une version précise.
 
 En texte :
 
-> Oriq, référentiel IA Act, version 1.4.0, vérifié le 18 octobre 2026,
+> Oriq, référentiel IA Act, version 1.4.1, vérifié le 18 octobre 2026,
 > <https://oriq.fr/ia-act/>, DOI 10.5281/zenodo.22810935
 
 ## Comment l'utiliser dans un programme

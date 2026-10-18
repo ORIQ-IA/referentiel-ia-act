@@ -37,6 +37,12 @@ le mois suivant. Elles ne vivent plus qu'ici, et le délai se calcule au rendu.
 
 Aucun fait réglementaire modifié. Vérification à la source inchangée, 11 septembre 2026.
 
+## `ia-act.v1.json` 1.4.1, 18 octobre 2026
+
+`sanctions.fondement` écrivait « article 113, point b) ». Les points a) à d) appartiennent au
+troisième alinéa de l'article 113 (règlement 2026/1744, article premier, point 40)) : le
+fondement est aligné sur celui des échéances, corrigées en 1.4.0. Aucun fait modifié.
+
 ## `ia-act.v1.json` 1.4.0, 18 octobre 2026
 
 Revue complète du fichier contre le texte officiel, le 18/10/2026 : règlement 2026/1744 lu en
