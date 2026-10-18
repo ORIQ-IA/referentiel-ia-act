@@ -26,8 +26,8 @@ abstract: >-
   d'exigibilite, la condition d'application, les exceptions et le palier de
   sanction, chapitre III compris.
 type: dataset
-version: "1.3.4"
-date-released: "2026-09-13"
+version: "1.4.0"
+date-released: "2026-10-18"
 license: CC-BY-4.0
 doi: "10.5281/zenodo.22810935"
 identifiers:

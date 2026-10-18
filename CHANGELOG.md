@@ -37,6 +37,76 @@ le mois suivant. Elles ne vivent plus qu'ici, et le délai se calcule au rendu.
 
 Aucun fait réglementaire modifié. Vérification à la source inchangée, 11 septembre 2026.
 
+## `ia-act.v1.json` 1.4.0, 18 octobre 2026
+
+Revue complète du fichier contre le texte officiel, le 18/10/2026 : règlement 2026/1744 lu en
+entier au Journal officiel en français et en anglais
+(<https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202601744>), règlement
+2024/1689 d'origine pour les articles non modifiés, FAQ de la Commission sur la maîtrise de
+l'IA. Aucune des sept dates ne change. Aucun texte publié entre le 1er août et le 18 octobre
+2026 ne les contredit.
+
+**Deux affirmations fausses, corrigées** (`sanctions`) :
+- `note_omnibus` attribuait à l'omnibus les avertissements, les mesures non monétaires et la
+  prise en compte de la viabilité des PME. Ils figurent à l'article 99, paragraphe 1, du texte
+  de 2024. L'omnibus les étend seulement aux petites entreprises à moyenne capitalisation
+  (article premier, point 38) a)).
+- `regle` appliquait le plafond le plus faible aux « petites entreprises de taille
+  intermédiaire » pour toutes les amendes. Le nouveau paragraphe 6 bis le limite aux
+  paragraphes 4 et 5 : pas aux pratiques interdites. Le terme officiel est « petite entreprise
+  à moyenne capitalisation ».
+
+**Fondements rectifiés** : la date générale du 2 août 2026 relève du deuxième alinéa de
+l'article 113, pas du premier ; les points a) à c) appartiennent à son troisième alinéa ; la
+tolérance de marquage du 2 décembre 2026 vient de l'article 111, paragraphe 4 (article
+premier, point 39) b)), pas de l'article 113. L'échéance du 3 août 2026 dit maintenant
+qu'elle vient de la FAQ de la Commission, pas du règlement.
+
+**Imprécisions levées** : libellé de l'article 4 (« niveau suffisant » a disparu du texte
+modifié) ; article 50.4 (l'exception artistique vise les images, sons et vidéos, et allège
+l'obligation sans la supprimer) ; report de l'annexe III limité aux sections 1 à 3 du
+chapitre III ; article 26.7 (information des représentants pour tout système à haut risque
+utilisé au travail) ; article 6.3 (quatre conditions et exclusion du profilage, allègement
+de l'annexe VIII, section B) ; annexe I (sections A et B, machines passées en B) ; libellé
+des deux interdictions ajoutées, avec leur portée (paragraphe 1 bis) et la numérotation
+française ; notation sociale et catégorisation biométrique alignées sur le texte.
+
+**Ajouts** : article 4 bis (données sensibles pour détecter les biais, faculté sans
+obligation), article 111.2 (systèmes à haut risque déjà en service), article 27 (analyse
+d'impact sur les droits fondamentaux), nouvel article 25.2 dans le piège du changement de
+rôle, article 50.5 et 50.7, lignes directrices C(2026) 5054 du 20 juillet 2026.
+
+**Autorités françaises** : nouveau bloc `autorites_france`, statut `en_projet`. Aucune
+désignation publiée au Journal officiel au 18/10/2026 ; projet de loi DDADUE adopté par le
+Sénat le 18/02/2026, en première lecture à l'Assemblée nationale. Sources :
+<https://www.senat.fr/dossier-legislatif/pjl25-118.html>,
+<https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act>.
+Le point `a_verifier` reste ouvert, avec une date de revue au 18 janvier 2027.
+
+## `obligations.v1.json` 1.2.1, 18 octobre 2026
+
+Mêmes sources et même revue que `ia-act.v1.json` 1.4.0. Libellé de l'article 4 aligné sur le
+texte modifié ; article 50.4, exception artistique rattachée aux images, sons et vidéos ;
+interdictions ajoutées, libellé et portée précisés. Aucune date d'exigibilité modifiée.
+
+## `veille.v1.json` 1.1.1, 6 octobre 2026
+
+Empreinte de `service_desk_art50` relevée à nouveau (`72bd1b27c20c18bc` vers `731bec2104ad8c1e`),
+signalée par le contrôle des empreintes. Page relue le 06/10/2026 :
+<https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50>.
+
+Ce qui a changé sur la page : le paragraphe 50.7 y est marqué « amended ». Il prévoit désormais
+que la Commission, après avis du Comité, juge si l'adhésion aux codes de bonnes pratiques suffit
+pour les obligations des paragraphes 2 et 4 (procédure de l'article 56(6)), et peut à défaut
+adopter un acte d'exécution fixant des règles communes. Le menu de la page liste aussi un
+article 4a (données sensibles pour la détection et la correction des biais), ajouté par le
+texte modificatif, ce qui change à lui seul l'empreinte de la page entière.
+
+Les paragraphes 1 à 6, qui posent les obligations reprises dans `ia-act.v1.json` (information
+lors d'une interaction, marquage des contenus synthétiques, reconnaissance des émotions,
+hypertrucages et textes d'intérêt public), sont inchangés. `ia-act.v1.json` ne cite ni le 50.7
+ni l'article 4a : il n'est pas modifié. Seules l'empreinte et la date de vérification bougent.
+
 ## `veille.v1.json` 1.1.0, 11 septembre 2026
 
 Première version publiée, créée directement en 1.1.0 pour suivre le référentiel qu'elle

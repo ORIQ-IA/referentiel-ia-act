@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "verifie_le": "2026-09-13",
+  "version": "1.2.1",
+  "verifie_le": "2026-10-18",
   "verifie_par": "Oriq",
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.fr",
@@ -36,10 +36,10 @@
       "exigible_le": "2025-02-02",
       "statut": "exigible",
       "condition_application": "Toute entreprise qui met des systèmes d'IA entre les mains de personnes agissant pour son compte, salariés comme prestataires.",
-      "libelle": "Prendre des mesures pour soutenir le développement d'un niveau suffisant de littératie IA chez les personnes qui utilisent les systèmes pour leur compte.",
+      "libelle": "Prendre des mesures pour favoriser le développement de la littératie IA (le texte officiel dit « maîtrise de l'IA ») du personnel et des autres personnes qui utilisent les systèmes pour leur compte, sans obligation de garantir un niveau donné.",
       "supervision_nationale_depuis": "2026-08-03",
       "supervision_nationale_source": "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers",
-      "note_omnibus": "L'omnibus a transformé une obligation de résultat en obligation de moyens. Aucun niveau individuel n'a à être garanti. L'obligation reste contraignante pour tout déployeur.",
+      "note_omnibus": "L'omnibus a transformé une obligation de résultat en obligation de moyens, dans une rédaction applicable depuis le 27 juillet 2026. Aucun niveau individuel n'a à être garanti, et la formule « niveau suffisant » a disparu du texte. L'obligation reste contraignante pour tout fournisseur et tout déployeur.",
       "palier_sanction": null,
       "note_sanction": "L'article 4 ne figure pas à l'article 99. Aucune amende directe ne le sanctionne. Il reste opposable, et un manquement pèse dans l'appréciation d'un autre manquement.",
       "source": "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers"
@@ -48,7 +48,7 @@
       "id": "art5_pratiques_interdites",
       "article": "5",
       "chapitre": "II",
-      "intitule": "Ne mettre en oeuvre aucune pratique interdite",
+      "intitule": "Ne mettre en œuvre aucune pratique interdite",
       "acteurs": [
         "fournisseur",
         "deployeur"
@@ -101,10 +101,10 @@
         },
         {
           "id": "contenus_intimes",
-          "libelle": "Génération de contenus intimes non consentis et de contenus pédocriminels.",
+          "libelle": "Génération ou manipulation de contenus qui montrent, sans son consentement, les parties intimes d'une personne identifiable ou cette personne dans une activité sexuellement explicite, ainsi que de contenus pédocriminels.",
           "exigible_le": "2026-12-02",
           "ajout": "omnibus 2026/1744",
-          "note": "Article 5(1), points ba) et bb), et article 5(1a) et (1b), insérés par l'omnibus. Seule pratique interdite qui ne vaut pas depuis le 2 février 2025 : l'article 113, point a), l'excepte et fixe son application au 2 décembre 2026."
+          "note": "Article 5, paragraphe 1, points b bis) et b ter), et paragraphes 1 bis et 1 ter, insérés par l'omnibus (numérotation anglaise : (ba), (bb), (1a), (1b)). La mise sur le marché n'est interdite que si cette production est la destination du système ou un résultat raisonnablement prévisible faute de garde-fous ; l'utilisation, que si le déployeur cherche à produire ce contenu. C'est la seule pratique interdite qui ne s'applique pas depuis le 2 février 2025 : l'article 113, troisième alinéa, point a), l'en excepte et la rend applicable au 2 décembre 2026."
         }
       ],
       "palier_sanction": "pratiques_interdites",
@@ -197,10 +197,10 @@
       "exigible_le": "2026-08-02",
       "statut": "exigible",
       "condition_application": "Publication d'un contenu image, son ou vidéo généré ou manipulé, ou d'un texte publié dans le but d'informer le public sur des questions d'intérêt public.",
-      "libelle": "Révéler qu'un contenu image, son ou vidéo a été généré ou manipulé. Pour un texte publié sur un sujet d'intérêt public, révéler également, sauf relecture éditoriale humaine avec responsabilité éditoriale assumée, ou oeuvre manifestement artistique ou satirique.",
+      "libelle": "Révéler qu'un contenu image, son ou vidéo constituant un hypertrucage a été généré ou manipulé. Pour un texte publié dans le but d'informer le public sur un sujet d'intérêt public, révéler également, sauf relecture ou contrôle éditorial humain avec responsabilité éditoriale assumée.",
       "exceptions": [
-        "Texte ayant fait l'objet d'une relecture éditoriale humaine avec responsabilité éditoriale assumée sur la publication.",
-        "Oeuvre manifestement artistique, créative, satirique ou fictionnelle, pour laquelle la révélation se fait sans entraver l'oeuvre."
+        "Texte ayant fait l'objet d'une relecture ou d'un contrôle éditorial humain, avec responsabilité éditoriale assumée sur la publication.",
+        "Image, son ou vidéo faisant partie d'une œuvre manifestement artistique, créative, satirique ou fictionnelle : l'obligation est allégée, pas supprimée. Il suffit de révéler l'existence du contenu d'une manière qui n'entrave pas l'œuvre."
       ],
       "palier_sanction": "autres_obligations",
       "source": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
@@ -425,7 +425,7 @@
       "palier_sanction": "autres_obligations",
       "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-17",
       "exceptions": [
-        "La mise en oeuvre est proportionnée à la taille de l'organisation du fournisseur.",
+        "La mise en œuvre est proportionnée à la taille de l'organisation du fournisseur.",
         "Un fournisseur déjà soumis à un système de gestion de la qualité sectoriel peut y intégrer ces aspects.",
         "Un établissement financier soumis aux exigences de gouvernance interne du droit des services financiers est réputé satisfaire à cet article, SAUF pour la gestion des risques, la surveillance après commercialisation et le signalement des incidents graves."
       ],
@@ -567,7 +567,7 @@
       "exigible_le": "2027-12-02",
       "statut": "a_venir",
       "condition_application": "ATTENTION, le champ est étroit et le marché s'en trompe. Trois catégories seulement : les organismes de droit public, les entités privées fournissant des services publics, et les déployeurs des systèmes des points 5 b) et 5 c) de l'annexe III. Les systèmes du point 2 de l'annexe III en sont exclus.",
-      "libelle": "Avant le déploiement : décrire les processus dans lesquels le système sera utilisé, la période et la fréquence d'usage, les catégories de personnes affectées, les risques spécifiques de préjudice, la mise en oeuvre du contrôle humain, et les mesures à prendre si les risques se matérialisent. Puis notifier les résultats à l'autorité de surveillance du marché.",
+      "libelle": "Avant le déploiement : décrire les processus dans lesquels le système sera utilisé, la période et la fréquence d'usage, les catégories de personnes affectées, les risques spécifiques de préjudice, la mise en œuvre du contrôle humain, et les mesures à prendre si les risques se matérialisent. Puis notifier les résultats à l'autorité de surveillance du marché.",
       "palier_sanction": "autres_obligations",
       "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-27",
       "exceptions": [
