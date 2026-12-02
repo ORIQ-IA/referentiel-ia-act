@@ -1,5 +1,5 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "verifie_le": "2026-10-18",
   "verifie_par": "Oriq",
   "licence": "CC BY 4.0",
@@ -91,7 +91,7 @@
     },
     {
       "date": "2026-12-02",
-      "statut": "a_venir",
+      "statut": "applicable",
       "objet": "Fin de la tolérance pour le marquage lisible par machine des contenus générés, pour les systèmes d'IA générative déjà sur le marché avant le 2 août 2026. Entrée en application des deux interdictions ajoutées par l'omnibus à l'article 5, sur les contenus intimes non consentis et les contenus pédocriminels.",
       "articles": [
         "50.2",

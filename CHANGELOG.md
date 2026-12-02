@@ -12,6 +12,10 @@ qui réécrit son passé ne peut pas être vérifié.
 Les versions suivent le versionnage sémantique. Un correctif ne touche pas au
 droit ; une version mineure ajoute ou corrige un fait.
 
+## `ia-act.v1.json` 1.4.2, 2 décembre 2026
+
+L'échéance du 2 décembre 2026 passe de « a_venir » à « applicable » : sa date est atteinte. Rien d'autre ne change. Source : l'échéance elle-même (article 111, paragraphe 4, et article 113, troisième alinéa, point a), du règlement 2024/1689 modifié par le règlement 2026/1744), déjà citée dans le fichier.
+
 ## `ia-act.v1.json` 1.0.0, 11 septembre 2026
 
 Première version. Établie à partir du règlement 2024/1689 et de sa modification par le
@@ -94,6 +98,27 @@ Le point `a_verifier` reste ouvert, avec une date de revue au 18 janvier 2027.
 Mêmes sources et même revue que `ia-act.v1.json` 1.4.0. Libellé de l'article 4 aligné sur le
 texte modifié ; article 50.4, exception artistique rattachée aux images, sons et vidéos ;
 interdictions ajoutées, libellé et portée précisés. Aucune date d'exigibilité modifiée.
+
+## `veille.v1.json` 1.1.2, 2 novembre 2026
+
+Deux empreintes relevées à nouveau, signalées par la veille mensuelle du 1er novembre
+(alerte `ia_act_veille`). Les deux pages ont été relues le 02/11/2026.
+
+- `service_desk_art50` (`731bec2104ad8c1e` vers `14df394cf307dd4c`),
+  <https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50>. Le texte de l'article 50
+  n'a pas changé : paragraphes 1 à 6 identiques, paragraphe 7 toujours marqué « amended » et
+  conforme à ce que dit `ia-act.v1.json` (`codes_de_bonne_pratique`). La page cite toujours la
+  version consolidée d'EUR-Lex du 27 juillet 2026. L'écart vient de l'habillage du site
+  (menu et rubriques de navigation), qui compte dans l'empreinte de la page entière.
+- `ec_code_contenus` (`5b410916a85852d4` vers `d34f4968e79f678c`),
+  <https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content>, mise
+  à jour le 19 octobre 2026. Elle confirme ce que la revue du 18/10 avait déjà relevé : code
+  final publié le 10 juin 2026, jugé adéquat par la Commission et le Comité IA, adhésion
+  volontaire, environ 190 signataires, groupes de travail des signataires (marquage et
+  détection, étiquetage). Aucun acte d'exécution au titre du paragraphe 7.
+
+`ia-act.v1.json` et `obligations.v1.json` ne sont pas modifiés : aucune date, aucune
+obligation, aucun montant ne bouge. Seules les empreintes et la date de vérification changent.
 
 ## `veille.v1.json` 1.1.1, 6 octobre 2026
 
