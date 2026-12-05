@@ -1,5 +1,5 @@
 {
-  "version": "1.4.2",
+  "version": "1.4.3",
   "verifie_le": "2026-10-18",
   "verifie_par": "Oriq",
   "licence": "CC BY 4.0",
@@ -303,7 +303,8 @@
       }
     ],
     "moment": "L'information est donnée de façon claire et reconnaissable, au plus tard lors de la première interaction ou de la première exposition, et respecte les règles d'accessibilité (article 50, paragraphe 5).",
-    "codes_de_bonne_pratique": "L'article 50, paragraphe 7, modifié par l'omnibus, charge la Commission de vérifier si l'application des codes de bonne pratique suffit à respecter les paragraphes 2 et 4, et lui permet à défaut d'adopter un acte d'exécution fixant des règles communes.",
+    "codes_de_bonne_pratique": "L'article 50, paragraphe 7, modifié par l'omnibus, charge la Commission de vérifier si l'application des codes de bonne pratique suffit à respecter les paragraphes 2 et 4, et lui permet à défaut d'adopter un acte d'exécution fixant des règles communes. Cette vérification est faite pour le code de bonne pratique sur la transparence des contenus générés par l'IA, publié dans sa version finale le 10 juin 2026 : la Commission et le Comité IA ont confirmé qu'il est un outil volontaire adéquat pour démontrer le respect des obligations de transparence. L'adhésion reste volontaire et ne dispense pas des obligations de l'article 50 ; qui ne le signe pas doit démontrer par lui-même que ses mesures sont adéquates. Environ 190 signataires fin juillet 2026.",
+    "codes_de_bonne_pratique_source": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
     "lignes_directrices": {
       "reference": "C(2026) 5054",
       "date": "2026-07-20",

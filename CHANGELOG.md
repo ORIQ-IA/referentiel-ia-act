@@ -12,6 +12,38 @@ qui réécrit son passé ne peut pas être vérifié.
 Les versions suivent le versionnage sémantique. Un correctif ne touche pas au
 droit ; une version mineure ajoute ou corrige un fait.
 
+## `ia-act.v1.json` 1.4.3, 5 décembre 2026
+
+`transparence.codes_de_bonne_pratique` porte désormais le résultat de la vérification prévue à
+l'article 50, paragraphe 7 : la Commission et le Comité IA ont confirmé que le code de bonne
+pratique sur la transparence des contenus générés par l'IA (version finale publiée le 10 juin
+2026) est un outil volontaire adéquat pour démontrer le respect des obligations de transparence.
+L'adhésion reste volontaire, les obligations de l'article 50 restent des obligations légales, et
+qui ne signe pas doit démontrer lui-même l'adéquation de ses mesures. Environ 190 signataires fin
+juillet 2026. Nouveau champ `codes_de_bonne_pratique_source`. Aucune date, aucune obligation,
+aucun montant ne bouge. Source :
+<https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content>, page
+mise à jour le 25 novembre 2026, relue le 5 décembre 2026 (« The Commission and the AI Board have
+confirmed that the code is an adequate voluntary tool to demonstrate compliance with the AI Act
+transparency obligations »).
+
+## `veille.v1.json` 1.1.3, 5 décembre 2026
+
+Quatre empreintes relevées à nouveau, signalées par la veille mensuelle du 1er décembre
+(alerte `ia_act_veille`, où `ec_code_contenus` était déclarée illisible ce jour-là). Les
+quatre pages ont été relues le 05/12/2026 ; `ec_transparence_faq` est identique.
+
+- `service_desk_art50` (`14df394cf307dd4c` vers `6add329cfc728e41`). Texte de l'article 50
+  inchangé, paragraphe 7 toujours marqué « amended », version consolidée d'EUR-Lex du 27 juillet
+  2026. Écart d'habillage.
+- `ec_lignes_directrices` (`b528a4d0e4cdc8b1` vers `5112127beae3e45b`), page mise à jour le
+  1er décembre 2026. Lignes directrices C(2026) 5054 inchangées sur le fond.
+- `ec_code_contenus` (`d34f4968e79f678c` vers `c7161dc768167246`), page mise à jour le
+  25 novembre 2026. Porte le fait repris dans `ia-act.v1.json` 1.4.3 ci-dessus.
+- `cnil_ia` (`357d14e8c174c08a` vers `e0220450974e367e`). Actualités seulement (guide
+  CNIL et HAS sur l'IA en contexte de soins du 27/11, résolution sur l'éducation du 20/11,
+  enquête avec le Groupe VYV du 18/11). Rien qui touche le règlement.
+
 ## `ia-act.v1.json` 1.4.2, 2 décembre 2026
 
 L'échéance du 2 décembre 2026 passe de « a_venir » à « applicable » : sa date est atteinte. Rien d'autre ne change. Source : l'échéance elle-même (article 111, paragraphe 4, et article 113, troisième alinéa, point a), du règlement 2024/1689 modifié par le règlement 2026/1744), déjà citée dans le fichier.
